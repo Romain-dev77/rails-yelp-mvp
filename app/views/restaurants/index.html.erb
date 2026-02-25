@@ -1,0 +1,7 @@
+<ul>
+  <% @restaurants.each do |restaurant| %>
+  <li><%= restaurant.name %> <%= restaurant.address %> <%= restaurant.category %> <%= link_to "See details", restaurant_path(restaurant), class: "btn btn-info" %></li>
+  <% end %>
+
+ <%# <%= link_to "add a restaurant", restaurants_new_path %>
+</ul>
